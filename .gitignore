@@ -205,3 +205,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+/.vs/
+/ceidg_scraper/sandbox.py
+/ceidg_scraper/out/

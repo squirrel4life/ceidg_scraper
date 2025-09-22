@@ -1,0 +1,29 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Raport CEIDG</title>
+</head>
+<body>
+    {% for entry in entries %}
+    <article>
+        <header><h1>{{ entry.human_data }}</h1></header>
+        <section>
+            <h2>Dane firmy</h2>
+            <dl>
+                <dt>Nazwa</dt>
+                <dd>{{ entry.company_data.company_name }}</dd>
+                <dt>NIP</dt>
+                <dd>{{ entry.company_data.nip }}</dd>
+                <dt>REGON</dt>
+                <dd>{{ entry.company_data.regon }}</dd>
+            </dl>
+        </section>
+        <section>
+            <h2>Działalność</h2>
+            <p><strong>{{ entry.business_area }}</strong></p>
+        </section>
+        <footer>*****</footer>
+    </article>
+    {% endfor %}
+</body>
+</html>
